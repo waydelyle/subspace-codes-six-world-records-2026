@@ -1,0 +1,24 @@
+{
+  "title": "Six New Lower Bounds for Constant-Dimension Subspace Codes Over F_2 and F_3",
+  "upload_type": "dataset",
+  "description": "Exhaustively verified witness files, standalone C++20 verification code, and reproducible combinatorial search solvers establishing six new lower bounds for constant-dimension subspace codes A_q(n, d; k) over F_2 and F_3: A_2(12, 6; 4) >= 66,889 (+27 vs Bayreuth 2019 66,862; +50 vs Kurz Dec 21, 2026 Table 7.1 66,839), A_2(13, 8; 6) >= 2,097,485 (+260 vs Kurz Table 7.1 2,097,225; +60 above the conditional Etzion-Silberstein multilevel bound M_2(13, 8; 6) = 2,097,425 in Kurz Appendix B, Table B.1 / Feng-Kurz-Liu 2020), A_2(15, 8; 5) >= 1,052,749 (+38 vs Kurz Table 7.1 1,052,711; +6 above the conditional Etzion-Silberstein multilevel bound M_2(15, 8; 5) = 1,052,743), A_2(14, 8; 6) >= 16,779,097 (+572 vs Kurz Table 7.1 16,778,525), A_2(13, 6; 5) >= 16,855,591 (+5,679 vs He et al., Designs, Codes and Cryptography 94: Art. 225, Nov 2026: 16,849,912), and A_3(10, 6; 5) >= 14,350,117 (+457 vs Bayreuth 2019 / Feng-Kurz-Liu 2020: 14,349,660, saturating 100% of the exact ternary LMRD ceiling 3^15 + [5 choose 3]_3). Built within the lifted MRD-plus-supplement framework of Etzion and Silberstein (2013), Heinlein (2019), and Kurz (2020/2026) using cache-resident dual-functional simulated annealing, bijection-swap simulated annealing, degree-ordered CSP lifting, and 64-bit open-addressing kick-1 cuckoo 3-space packing.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "keywords": [
+    "subspace codes",
+    "constant-dimension codes",
+    "network coding",
+    "lifted MRD codes",
+    "Gabidulin codes",
+    "combinatorial optimization",
+    "finite geometry",
+    "Grassmannian"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng"
+}
